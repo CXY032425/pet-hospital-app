@@ -5,7 +5,7 @@
         <view class="navbar">
             <view class="location">
                 <text class="iconfont icon-code"/>
-                <text class="location-text">丫丫宠物医院</text>
+                <text class="location-text">EDG宠物医院</text>
             </view>
         </view>
 
@@ -49,13 +49,6 @@
                     </view>
                     <text class="service-text">养宠知识</text>
                 </view>
-                <!-- AI问诊 -->
-                <view class="service-item" @click="goToService('chat')">
-                    <view class="service-icon bg-pink">
-                        <text class="iconfont icon-chongwuquan-"/>
-                    </view>
-                    <text class="service-text">AI问诊</text>
-                </view>
             </view>
         </view>
 
@@ -69,7 +62,7 @@
                 <view class="hospital-details">
                     <!-- 医院描述文字 -->
                     <text class="hospital-desc">
-                        丫丫宠物医院是一家专业的宠物医疗机构，拥有先进的诊疗设备和经验丰富的兽医团队。
+                        EDG宠物医院是一家专业的宠物医疗机构，拥有先进的诊疗设备和经验丰富的兽医团队。
                         我们提供全面的宠物医疗服务，包括常规体检、疫苗接种、外科手术、美容护理等。
                         医院秉承"关爱宠物，服务至上"的理念，为每一位宠物主人提供最优质的服务。
                     </text>
@@ -201,7 +194,7 @@ const goToService = (service) => {
 
 /* 单个服务项样式 */
 .service-item {
-    width: 25%;                 /* 宽度25%，一行4个 */
+    width: 33.3333%;            /* 一行3个 */
     display: flex;              /* 弹性布局 */
     flex-direction: column;     /* 垂直排列 */
     align-items: center;        /* 水平居中 */

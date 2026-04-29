@@ -1,4 +1,3 @@
-
 .uniui-cart-filled:before {
   content: "\e6d0";
 }
@@ -283,28 +282,12 @@
   content: "\e69f";
 }
 
-.uniui-chatboxes-filled:before {
-  content: "\e692";
-}
-
 .uniui-contact:before {
   content: "\e693";
 }
 
-.uniui-chatbubble-filled:before {
-  content: "\e694";
-}
-
 .uniui-contact-filled:before {
   content: "\e695";
-}
-
-.uniui-chatboxes:before {
-  content: "\e696";
-}
-
-.uniui-chatbubble:before {
-  content: "\e697";
 }
 
 .uniui-upload-filled:before {
@@ -463,10 +446,6 @@
   content: "\e658";
 }
 
-.uniui-chat-filled:before {
-  content: "\e659";
-}
-
 .uniui-camera:before {
   content: "\e65a";
 }
@@ -477,10 +456,6 @@
 
 .uniui-checkmarkempty:before {
   content: "\e65c";
-}
-
-.uniui-chat:before {
-  content: "\e65d";
 }
 
 .uniui-circle-filled:before {

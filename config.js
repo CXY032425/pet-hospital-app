@@ -10,7 +10,7 @@ const config = {
   // 应用信息
   appInfo: {
     // 应用名称
-    name: "huacai-app-vue3",
+    name: "pethospital-app-vue3",
     // 应用版本
     version: "1.0.0",
     // 应用logo

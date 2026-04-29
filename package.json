@@ -1,5 +1,5 @@
 {
-  "name": "huacai-app-vue3",
+  "name": "pethospital-app-vue3",
   "version": "1.0.0",
   "description": "",
   "main": "main.js",
@@ -10,7 +10,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://gitee.com/cauliflower_2/huacai-app-vue3.git"
+    "url": "https://gitee.com/cauliflower_2/pethospital-app-vue3.git"
   },
   "keywords": [],
   "author": "",

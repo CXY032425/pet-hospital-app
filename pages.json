@@ -15,7 +15,7 @@
     {
       "path": "pages/index",
       "style": {
-        "navigationBarTitleText": "丫丫宠物医院",
+        "navigationBarTitleText": "EDG宠物医院",
         "navigationStyle": "custom"
       }
     },
@@ -89,12 +89,6 @@
       "path": "pages/knowledge/detail",
       "style": {
         "navigationBarTitleText": "养宠知识"
-      }
-    },
-    {
-      "path": "pages/chat/index",
-      "style": {
-        "navigationBarTitleText": "AI问诊"
       }
     },
     {

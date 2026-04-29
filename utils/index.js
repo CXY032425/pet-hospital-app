@@ -1,4 +1,4 @@
-import { parseTime } from './huacai'
+import { parseTime } from './pethospital'
 
 /**
  * 表格时间格式化

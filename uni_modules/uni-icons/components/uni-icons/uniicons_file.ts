@@ -1,16 +1,15 @@
-
 export type IconsData = {
-	id : string
-	name : string
-	font_family : string
-	css_prefix_text : string
-	description : string
-	glyphs : Array<IconsDataItem>
+  id : string
+  name : string
+  font_family : string
+  css_prefix_text : string
+  description : string
+  glyphs : Array<IconsDataItem>
 }
 
 export type IconsDataItem = {
-	font_class : string
-	unicode : string
+  font_class : string
+  unicode : string
 }
 
 
@@ -70,30 +69,6 @@ export const fontData = [
   {
     "font_class": "cart-filled",
     "unicode": "\ue6d0"
-  },
-  {
-    "font_class": "chat",
-    "unicode": "\ue65d"
-  },
-  {
-    "font_class": "chat-filled",
-    "unicode": "\ue659"
-  },
-  {
-    "font_class": "chatboxes",
-    "unicode": "\ue696"
-  },
-  {
-    "font_class": "chatboxes-filled",
-    "unicode": "\ue692"
-  },
-  {
-    "font_class": "chatbubble",
-    "unicode": "\ue697"
-  },
-  {
-    "font_class": "chatbubble-filled",
-    "unicode": "\ue694"
   },
   {
     "font_class": "checkbox",
@@ -167,10 +142,10 @@ export const fontData = [
     "font_class": "down",
     "unicode": "\ue6b8"
   },
-	{
-	  "font_class": "bottom",
-	  "unicode": "\ue6b8"
-	},
+  {
+    "font_class": "bottom",
+    "unicode": "\ue6b8"
+  },
   {
     "font_class": "download",
     "unicode": "\ue68d"
@@ -615,10 +590,10 @@ export const fontData = [
     "font_class": "up",
     "unicode": "\ue6b6"
   },
-	{
-	  "font_class": "top",
-	  "unicode": "\ue6b6"
-	},
+  {
+    "font_class": "top",
+    "unicode": "\ue6b6"
+  },
   {
     "font_class": "upload",
     "unicode": "\ue690"
@@ -660,5 +635,3 @@ export const fontData = [
     "unicode": "\ue691"
   }
 ] as IconsDataItem[]
-
-// export const fontData = JSON.parse<IconsDataItem>(fontDataJson)

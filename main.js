@@ -4,7 +4,7 @@ import store from './store' // store
 import directive from './directive' // directive
 import plugins from './plugins' // plugins
 import './permission' // permission
-import { parseTime, resetForm, addDateRange, handleTree, selectDictLabel, selectDictLabels, tansParams, uniappRules } from '@/utils/huacai'
+import { parseTime, resetForm, addDateRange, handleTree, selectDictLabel, selectDictLabels, tansParams, uniappRules } from '@/utils/pethospital'
 
 import {
 	useDict

@@ -79,7 +79,7 @@
                     <view class="doctor-info">
                         <text class="doctor-name">疫苗接种服务</text>
                         <text class="doctor-title">专业疫苗服务</text>
-                        <text class="doctor-department">丫丫宠物医院</text>
+                        <text class="doctor-department">EDG宠物医院</text>
                     </view>
                 </view>
             </view>
